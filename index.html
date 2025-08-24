@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>잘할거니까 - 태스크 트래커</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- 인트로 화면 -->
+  <div id="intro">
+    <h1>ㅈㅎㄱㄴㄲ</h1>
+    <button onclick="startApp()">시작하기</button>
+  </div>
+
+  <!-- 메인 앱 화면 -->
+  <div id="app" style="display:none;">
+    <h1>잘할거니까 ✅</h1>
+
+    <!-- 달력 -->
+    <div class="calendar">
+      <input type="date" id="datePicker" onchange="changeDate()" />
+    </div>
+
+    <!-- 할 일 입력 -->
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="할 일을 입력하세요">
+      <input type="text" id="memoInput" placeholder="메모 (선택)">
+      <button onclick="addTask()">추가</button>
+    </div>
+
+    <!-- 할 일 목록 -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
